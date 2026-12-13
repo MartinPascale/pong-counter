@@ -19,4 +19,42 @@ code {
   display: flex;
   align-items: center;
   justify-content: center;
+  transition: background 0.3s ease;
+}
+
+.App.dark {
+  background: linear-gradient(82deg, #0a1628, #1a2a4a);
+}
+
+.theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 100;
+  padding: 10px 20px;
+  border-radius: 40px;
+  border: 2px solid #0864ff;
+  background-color: white;
+  color: #3b475b;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background-color: #0864ff;
+  color: white;
+}
+
+.App.dark .theme-toggle {
+  border-color: #4da3ff;
+  background-color: #1e2d4a;
+  color: #c8d6e5;
+}
+
+.App.dark .theme-toggle:hover {
+  background-color: #4da3ff;
+  color: #0a1628;
 }
